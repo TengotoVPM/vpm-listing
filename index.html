@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tengoto VPM Repository — MLP VRAM Optimiser</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #181c26;
+      --border: #2a3142;
+      --text: #e8ecf4;
+      --muted: #98a2b8;
+      --accent: #4f8cff;
+      --accent-hover: #6aa0ff;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    .sub { color: var(--muted); margin: 0 0 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 600;
+      text-decoration: none; border: 1px solid transparent; cursor: pointer;
+      font-size: 0.96rem; transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: transparent; color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .url-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: #10131b; border: 1px solid var(--border); border-radius: 8px;
+      padding: 10px 14px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.88rem; overflow-x: auto;
+    }
+    .badge {
+      display: inline-block; font-size: 0.78rem; font-weight: 600;
+      padding: 2px 8px; border-radius: 999px; background: rgba(79,140,255,0.16);
+      color: #8cb6ff; margin-left: 8px; vertical-align: middle;
+    }
+    ul { padding-left: 20px; margin: 10px 0 0; }
+    li { margin-bottom: 6px; color: var(--muted); }
+    li strong { color: var(--text); }
+    .footer { text-align: center; color: var(--muted); font-size: 0.86rem; margin-top: 24px; }
+    .footer a { color: var(--accent); text-decoration: none; }
+    .copied { color: var(--ok); font-size: 0.85rem; margin-left: 8px; display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Tengoto VPM Repository</h1>
+      <p class="sub">Official VRChat Creator Companion (VCC) package listing by Tengoto.</p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Fpatinbsb.github.io%2Fvpm-listing%2Findex.json">
+          + Add to VRChat Creator Companion (VCC)
+        </a>
+        <a class="btn btn-secondary" href="https://x.com/Tengoto2" target="_blank" rel="noopener">
+          X / Twitter (@Tengoto2)
+        </a>
+      </div>
+
+      <div class="url-box">
+        <span id="repoUrl">https://patinbsb.github.io/vpm-listing/index.json</span>
+        <button class="btn btn-secondary" style="padding:6px 12px;font-size:0.82rem;" onclick="copyUrl()">Copy URL</button>
+      </div>
+      <span id="copiedMsg" class="copied">Copied! Paste into VCC → Settings → Packages → Add Repository.</span>
+    </div>
+
+    <div class="card">
+      <h2 style="margin:0 0 8px;">MLP VRAM Optimiser <span class="badge">v1.2.0</span></h2>
+      <p style="margin:0 0 12px;color:var(--muted);">
+        1-Click Non-Destructive Neural Texture Compression for VRChat Avatars.
+        Trains a tiny per-material Multi-Layer Perceptron (MLP) directly on your GPU inside Unity
+        to compress up to 6 texture slots into 1–2 compact BC7/BC1 latent maps — dramatically reducing VRAM with zero Python or PyTorch required.
+      </p>
+      <ul>
+        <li><strong>Supported Shaders:</strong> Poiyomi Toon/Pro (8.1 / 9.x / 10.x), lilToon (1.x / 2.x), and lilMCR (Macaron).</li>
+        <li><strong>GPU Specs:</strong> Minimum DX11/Vulkan/Metal GPU with 4 GB VRAM (GTX 1060 / RX 570 / Apple M1); Recommended 6–8 GB+ VRAM (RTX 2060 / RTX 3060 / RX 6600+).</li>
+        <li><strong>Usage:</strong> After installing via VCC, open <code>Tools → MLP VRAM optimiser</code> in Unity 2022.3.</li>
+        <li><strong>License:</strong> Personal, non-commercial VRChat avatar use (see <code>LICENSE.txt</code>).</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      Hosted for <a href="https://vcc.docs.vrchat.com/" target="_blank" rel="noopener">VRChat Creator Companion</a> ·
+      <a href="index.json">index.json</a>
+    </div>
+  </div>
+  <script>
+    function copyUrl() {
+      const text = document.getElementById('repoUrl').textContent.trim();
+      navigator.clipboard.writeText(text).then(() => {
+        const msg = document.getElementById('copiedMsg');
+        msg.style.display = 'inline-block';
+        setTimeout(() => msg.style.display = 'none', 3000);
+      });
+    }
+  </script>
+</body>
+</html>
