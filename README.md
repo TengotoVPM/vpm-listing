@@ -2,8 +2,8 @@
 
 Official **VRChat Creator Companion (VCC)** package listing by **Tengoto** ([X / Twitter @Tengoto2](https://x.com/Tengoto2)).
 
-- **Landing Page (1-Click Add to VCC):** https://patinbsb.github.io/vpm-listing/
-- **VCC Repository URL:** `https://patinbsb.github.io/vpm-listing/index.json`
+- **Landing Page (1-Click Add to VCC):** https://tengotovpm.github.io/vpm-listing/
+- **VCC Repository URL:** `https://tengotovpm.github.io/vpm-listing/index.json`
 
 ## Included Package
 

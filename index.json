@@ -1,7 +1,7 @@
 {
   "name": "Tengoto VPM Repository",
   "id": "com.tengoto.vpm-listing",
-  "url": "https://patinbsb.github.io/vpm-listing/index.json",
+  "url": "https://tengotovpm.github.io/vpm-listing/index.json",
   "author": "Tengoto",
   "packages": {
     "com.tengoto.mlp-vram-optimiser": {
@@ -21,8 +21,8 @@
             "Assets/MLP VRAM Optimiser/Editor": "",
             "Assets/MLP VRAM Optimiser/Shaders": ""
           },
-          "url": "https://patinbsb.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.2.0.zip",
-          "zipSHA256": "682da0e729d9113b97e0a9fcbba00adf2fcd45ae118ef11949f8374b3204970b",
+          "url": "https://tengotovpm.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.2.0.zip",
+          "zipSHA256": "eaa107a8f6e2ce7693436db86e93de4652dbb9b04b21cb6636a7fce3ac7ec654",
           "license": "Personal Non-Commercial (see LICENSE.txt)"
         }
       }
