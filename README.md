@@ -7,7 +7,7 @@ Official **VRChat Creator Companion (VCC)** package listing by **Tengoto** ([X /
 
 ## Included Package
 
-### MLP VRAM Optimiser (`com.tengoto.mlp-vram-optimiser` — v1.3.1)
+### MLP VRAM Optimiser (`com.tengoto.mlp-vram-optimiser` — v1.3.2)
 1-Click Non-Destructive Neural Texture Compression for VRChat Avatars.
 
 - **How it works:** Trains a small per-material **Multi-Layer Perceptron (MLP)** neural network directly on your GPU inside Unity (via ComputeShaders — zero Python, PyTorch, or cloud required) and packs up to 6 texture slots (Albedo + Alpha, Normal, AO, Metallic/Smoothness, Emission / MatCap / Alpha Masks) into **1–2 compact BC7/BC1 latent textures** plus lightweight per-material MLP weights decoded per pixel in real time.
