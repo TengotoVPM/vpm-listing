@@ -158,6 +158,25 @@
           "zipSHA256": "869ff993f05ac06a2994a50e620c1ecd5573b9a6d5b68775fcdbba883a99b361",
           "license": "Personal Non-Commercial (see LICENSE.txt)"
         },
+        "1.3.7": {
+          "name": "com.tengoto.mlp-vram-optimiser",
+          "displayName": "MLP VRAM Optimiser",
+          "version": "1.3.7",
+          "unity": "2022.3",
+          "description": "1-Click Non-Destructive Neural Texture Compression for VRChat Avatars (Poiyomi, lilToon & lilMCR). Trains a tiny per-material MLP natively on your GPU via Unity ComputeShaders — zero Python or PyTorch required.",
+          "author": {
+            "name": "Tengoto",
+            "url": "https://x.com/Tengoto2"
+          },
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets/MLP VRAM Optimiser/Editor": "",
+            "Assets/MLP VRAM Optimiser/Shaders": ""
+          },
+          "url": "https://tengotovpm.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.3.7.zip",
+          "zipSHA256": "103ad883036b39c97dcfbea7d10fd076081d19dd8b11464ad6a13e1cc0bb4ec7",
+          "license": "Personal Non-Commercial (see LICENSE.txt)"
+        },
         "1.4.0-beta.1": {
           "name": "com.tengoto.mlp-vram-optimiser",
           "displayName": "MLP VRAM Optimiser (SCSS Support)",
@@ -232,6 +251,25 @@
           },
           "url": "https://tengotovpm.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.4.0-beta.4.zip",
           "zipSHA256": "929c51e060a4239d23a629497e58d1c68d3d575f350c0b2cd9a3650c8311e0e8",
+          "license": "Personal Non-Commercial (see LICENSE.txt)"
+        },
+        "1.4.0-beta.5": {
+          "name": "com.tengoto.mlp-vram-optimiser",
+          "displayName": "MLP VRAM Optimiser (SCSS Support)",
+          "version": "1.4.0-beta.5",
+          "unity": "2022.3",
+          "description": "1-Click Non-Destructive Neural Texture Compression for VRChat Avatars (Poiyomi, lilToon, lilMCR & SCSS). Trains a tiny per-material MLP natively on your GPU via Unity ComputeShaders — zero Python or PyTorch required.",
+          "author": {
+            "name": "Tengoto",
+            "url": "https://x.com/Tengoto2"
+          },
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets/MLP VRAM Optimiser/Editor": "",
+            "Assets/MLP VRAM Optimiser/Shaders": ""
+          },
+          "url": "https://tengotovpm.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.4.0-beta.5.zip",
+          "zipSHA256": "ee8f50d28ca8ebf9671998a42da387f14a3a91c4e446a0bd89200f1a04292fc1",
           "license": "Personal Non-Commercial (see LICENSE.txt)"
         }
       }
