@@ -290,6 +290,25 @@
           "url": "https://tengotovpm.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.4.0-beta.5.zip",
           "zipSHA256": "ee8f50d28ca8ebf9671998a42da387f14a3a91c4e446a0bd89200f1a04292fc1",
           "license": "Personal Non-Commercial (see LICENSE.txt)"
+        },
+        "1.4.0": {
+          "name": "com.tengoto.mlp-vram-optimiser",
+          "displayName": "MLP VRAM Optimiser",
+          "version": "1.4.0",
+          "unity": "2022.3",
+          "description": "1-Click Non-Destructive Neural Texture Compression for VRChat Avatars (Poiyomi, lilToon, lilMCR & SCSS). Trains a tiny per-material MLP natively on your GPU via Unity ComputeShaders — zero Python or PyTorch required.",
+          "author": {
+            "name": "Tengoto",
+            "url": "https://x.com/Tengoto2"
+          },
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets/MLP VRAM Optimiser/Editor": "",
+            "Assets/MLP VRAM Optimiser/Shaders": ""
+          },
+          "url": "https://tengotovpm.github.io/vpm-listing/packages/com.tengoto.mlp-vram-optimiser-1.4.0.zip",
+          "zipSHA256": "90146dc7b8c60ad15d85c073b3e4bb9b378c220c5b5efda11ee3af3f7555cf23",
+          "license": "Personal Non-Commercial (see LICENSE.txt)"
         }
       }
     }
